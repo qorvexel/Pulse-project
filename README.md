@@ -47,11 +47,3 @@ python -m uvicorn main:app --reload
 ```
 
 Проверить http://localhost:8000/health — ожидается 200 и {"status":"healthy"}. Документация доступна по http://localhost:8000/docs.
-
-## API
-
-| Метод и путь | Ответ | Назначение |
-|---|---|---|
-| `GET /` | `{"message": "Hello World"}` | Проверка, что приложение отвечает |
-| `GET /health` | `{"status": "healthy"}` | Health-check |
-| `GET /docs` | Страница Swagger UI | Документация API |
